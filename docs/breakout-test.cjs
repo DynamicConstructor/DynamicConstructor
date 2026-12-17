@@ -2,6 +2,8 @@ const assert=require("node:assert/strict"),fs=require("node:fs"),vm=require("nod
 const html=fs.readFileSync(__dirname+"/breakout.html","utf8");
 const scripts=[...html.matchAll(/<script(?:[^>]*)>([\s\S]*?)<\/script>/g)].map(x=>x[1]);
 assert.equal(scripts.length,3);
+assert.ok(html.includes("<title>EscapeMetric | Engineering Escape Rooms</title>"));
+assert.ok(html.includes("ESCAPEMETRIC / TECHNICAL ESCAPE ROOMS"));
 const rooms=JSON.parse(scripts[0]),v=vm.createContext({});vm.runInContext(scripts[1],v);
 const E=vm.runInContext("BreakoutEngine",v),J=vm.runInContext("Judge",v);
 assert.equal(rooms.length,5);assert.equal(rooms.flatMap(r=>r.stages).length,20);
@@ -21,7 +23,7 @@ for(let i=0;i<5;i++)for(let l=0;l<4;l++){
    const q=st.puzzles[j];assert.equal(E.answer(s,q,q.kind==="code"?"nonexistent()":"invalid answer",1000),"wrong");
    assert.equal(E.answer(s,q,q.answer,1000),"correct");assert.equal(s.solved,j+1);
   }
-  assert.equal(E.exit(s,"111",1000),"wrong");assert.equal(E.exit(s,"444",1000),"escaped");assert.equal(E.score(s),400-40-(mode==="assessment"?0:20));assert.match(E.report(s,rooms[i],1000).codingStatus,/not assessed/);cases++;
+  assert.equal(E.exit(s,"111",1000),"wrong");assert.equal(E.exit(s,"444",1000),"escaped");assert.equal(E.score(s),400-40-(mode==="assessment"?0:20));assert.match(E.report(s,rooms[i],1000).codingStatus,/not assessed/);assert.equal(E.report(s,rooms[i],1000).brand,"EscapeMetric");assert.equal(E.report(s,rooms[i],1000).schema,"breakout-v2");cases++;
   let expired=E.create(i,l,mode,1000);assert.equal(E.tick(expired,1000+1600000),mode==="demo"?"active":"expired");
  }
 }
