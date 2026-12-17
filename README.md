@@ -1,6 +1,14 @@
 # Alexander M. Webb
 
-## Interactive technical simulation — start here
+## BREAKOUT — engineering escape rooms
+
+**[Play BREAKOUT online (no sign-in)](https://breakout-dynamicconstructor.elvenlavender5.chatgpt.site)** · [Game source](docs/breakout.html) · [Reproducible tests](docs/breakout-test.cjs)
+
+Original AI-assisted browser escape-room game built on the five educational projects below. All five rooms and four genuinely distinct difficulty tiers are available immediately: 20 challenges, 60 technical objectives, evidence hotspots, terminal puzzles, access-key recovery, locked exits, hint penalties, timers, and exportable practice reports. Employer demo mode is untimed; training and assessment are timed, with assessment hints disabled. Local progress is separate by mode. All scenarios and records are fictional; no real targets or live code execution.
+
+Verification: `node docs/breakout-test.cjs` checks all 60 room/tier/mode engine paths and 20 simulated DOM gameplay paths. Browser scoring is self-reported, not a secure assessment or evidence of Alexander's authorship. Each room links to its associated real coding assignment, which must be completed independently in its own repository. No personal completion is claimed.
+
+## Original technical simulation workbench
 
 **[Download/open the browser simulation source](docs/index.html)** · [Unified five-mission workbench](https://github.com/DynamicConstructor/DynamicConstructor/blob/main/docs/index.html)
 
