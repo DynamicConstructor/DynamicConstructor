@@ -1,12 +1,22 @@
 # Alexander M. Webb
 
-## BREAKOUT — engineering escape rooms
+## BREAKOUT — engineering escape rooms (Version 2)
 
 **[Play BREAKOUT online (no sign-in)](https://breakout-dynamicconstructor.elvenlavender5.chatgpt.site)** · [Game source](docs/breakout.html) · [Reproducible tests](docs/breakout-test.cjs)
 
-Original AI-assisted browser escape-room game built on the five educational projects below. All five rooms and four genuinely distinct difficulty tiers are available immediately: 20 challenges, 60 technical objectives, evidence hotspots, terminal puzzles, access-key recovery, locked exits, hint penalties, timers, and exportable practice reports. Employer demo mode is untimed; training and assessment are timed, with assessment hints disabled. Local progress is separate by mode. All scenarios and records are fictional; no real targets or live code execution.
+Original AI-assisted, resume-aligned technical practice game. Every room and tier is available immediately: 20 technical missions with two written evidence/diagnostic responses and one programming objective per mission (60 objectives). No multiple-choice questions. All code tests must pass to obtain the exit key.
 
-Verification: `node docs/breakout-test.cjs` checks all 60 room/tier/mode engine paths and 20 simulated DOM gameplay paths. Browser scoring is self-reported, not a secure assessment or evidence of Alexander's authorship. Each room links to its associated real coding assignment, which must be completed independently in its own repository. No personal completion is claimed.
+| Room | Technical focus |
+|---|---|
+| Silent Breach | Authentication logs, unique-account aggregation, rolling windows, alert suppression |
+| Database Lockdown | Exact lookup logic, input validation, allowlists and multi-tenant authorization |
+| Broken Trust | JavaScript/DOM trust boundaries, link validation, rendering policy and regression gates |
+| Ghost Network | Offline inventory differences, subnet reasoning, packet summaries and partial collection |
+| Mission Control | Velocity, acceleration, signed drag, numerical integration and telemetry disagreement |
+
+The browser interprets a restricted JavaScript expression subset without executing arbitrary code, opening network connections or targeting real systems. One public example and additional unseen client-side test cases must pass. Demo mode is untimed; training and assessment are timed, and assessment disables hints. All scores and exportable results are self-reported; fixtures and solutions are inspectable in the public source and are not tamper-proof or a credential.
+
+Verification: `node docs/breakout-test.cjs` checks 103 programming fixtures, rejects 20 hard-coded public-example solutions and 11 unsupported execution/property attempts, validates 60 room/tier/mode engine paths, and simulates 20 complete gameplay paths. The coding extensions in the linked repositories remain separate. Alexander's personal contributions and attempts are not claimed as complete.
 
 ## Original technical simulation workbench
 
