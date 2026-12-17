@@ -1,10 +1,10 @@
 # Alexander M. Webb
 
-## BREAKOUT — engineering escape rooms (Version 2)
+## EscapeMetric — engineering escape rooms (Version 2)
 
-**[Play BREAKOUT online (no sign-in)](https://breakout-dynamicconstructor.elvenlavender5.chatgpt.site)** · [Game source](docs/breakout.html) · [Reproducible tests](docs/breakout-test.cjs)
+**[Play the live demo (legacy Breakout URL; no sign-in)](https://breakout-dynamicconstructor.elvenlavender5.chatgpt.site)** · [Game source](docs/breakout.html) · [Reproducible tests](docs/breakout-test.cjs)
 
-Original AI-assisted, resume-aligned technical practice game. Every room and tier is available immediately: 20 technical missions with two written evidence/diagnostic responses and one programming objective per mission (60 objectives). No multiple-choice questions. All code tests must pass to obtain the exit key.
+EscapeMetric (formerly Breakout) is the working brand for an original AI-assisted, resume-aligned technical practice game. The existing public demo is an early prototype for a planned commercial technical training and assessment platform; paid memberships, verified credentials and employer licensing are not yet available. Every room and tier is available immediately: 20 technical missions with two written evidence/diagnostic responses and one programming objective per mission (60 objectives). No multiple-choice questions. All code tests must pass to obtain the exit key.
 
 | Room | Technical focus |
 |---|---|
@@ -16,7 +16,7 @@ Original AI-assisted, resume-aligned technical practice game. Every room and tie
 
 The browser interprets a restricted JavaScript expression subset without executing arbitrary code, opening network connections or targeting real systems. One public example and additional unseen client-side test cases must pass. Demo mode is untimed; training and assessment are timed, and assessment disables hints. All scores and exportable results are self-reported; fixtures and solutions are inspectable in the public source and are not tamper-proof or a credential.
 
-Verification: `node docs/breakout-test.cjs` checks 103 programming fixtures, rejects 20 hard-coded public-example solutions and 11 unsupported execution/property attempts, validates 60 room/tier/mode engine paths, and simulates 20 complete gameplay paths. The coding extensions in the linked repositories remain separate. Alexander's personal contributions and attempts are not claimed as complete.
+Verification: `node docs/breakout-test.cjs` checks 103 programming fixtures, rejects 20 hard-coded public-example solutions and 11 unsupported execution/property attempts, validates 60 room/tier/mode engine paths, and simulates 20 complete gameplay paths. The repository filenames, version-2 report schema and saved progress identifier retain their legacy names for compatibility. The coding extensions in the linked repositories remain separate. Alexander's personal contributions and attempts are not claimed as complete.
 
 ## Original technical simulation workbench
 
